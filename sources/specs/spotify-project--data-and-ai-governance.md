@@ -18,7 +18,7 @@ As an *AI and Data Governance Lead* for *Spotify*, design and pilot practical go
 - Implementation Plan for Data & AI Governance (Word/Google Doc)
 - Final Presentation to Stakeholders (PowerPoint/Google Slides)
 - Supplemental Resources & Documents (Provided below
-- 
+
 # 2. Project Steps
 
 ## 2.1. Step 1 - Understanding Spotify’s Data Landscape
